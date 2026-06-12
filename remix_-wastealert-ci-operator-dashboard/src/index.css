@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-green-dark: #1b5e20;
+  --color-brand-green: #2E7D32;
+  --color-brand-green-light: #E8F5E9;
+  --color-brand-yellow: #F57C00;
+  --color-brand-orange: #FF9800;
+  --color-brand-red: #D32F2F;
+  --color-brand-gray-bg: #F5F7FA;
+  --color-brand-text: #212121;
+  --color-brand-muted: #757575;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-gray-bg);
+    color: var(--color-brand-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom scrollbar for professional dashboard feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glowing pulsations for interactive map animation */
+@keyframes pulseGlowGreen {
+  0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(46, 125, 50, 0.7); }
+  70% { transform: scale(1.15); opacity: 0.9; box-shadow: 0 0 0 10px rgba(46, 125, 50, 0); }
+  100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(46, 125, 50, 0); }
+}
+
+@keyframes pulseGlowYellow {
+  0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(245, 124, 0, 0.7); }
+  70% { transform: scale(1.15); opacity: 0.9; box-shadow: 0 0 0 10px rgba(245, 124, 0, 0); }
+  100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(245, 124, 0, 0); }
+}
+
+@keyframes pulseGlowRed {
+  0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(211, 47, 47, 0.7); }
+  70% { transform: scale(1.15); opacity: 0.9; box-shadow: 0 0 0 10px rgba(211, 47, 47, 0); }
+  100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(211, 47, 47, 0); }
+}
+
+.map-glow-green {
+  animation: pulseGlowGreen 2s infinite;
+}
+
+.map-glow-yellow {
+  animation: pulseGlowYellow 2.2s infinite;
+}
+
+.map-glow-red {
+  animation: pulseGlowRed 1.8s infinite;
+}

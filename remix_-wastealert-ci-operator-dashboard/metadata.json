@@ -1,0 +1,8 @@
+{
+  "name": "Remix: WasteAlert CI Operator Dashboard",
+  "description": "A real-time monitoring platform for ECO Eburnie to manage fleets, track collection routes, and resolve urgent reports in Abidjan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
